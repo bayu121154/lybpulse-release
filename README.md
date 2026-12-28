@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="LYB.png" alt="Logo LYB" width="140">
+<img src="lyb.png" alt="Logo LYB" width="140">
 
 # LybPulse
 
@@ -8,6 +8,7 @@
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)
 ![Rust](https://img.shields.io/badge/Rust-Tauri%202-orange)
+![AI](https://img.shields.io/badge/Dibantu-AI-8A2BE2)
 [![Versi](https://img.shields.io/github/v/release/bayu121154/lybpulse-release?label=versi)](https://github.com/bayu121154/lybpulse-release/releases/latest)
 
 ### [⬇️ Unduh Versi Terbaru](https://github.com/bayu121154/lybpulse-release/releases/latest)
@@ -66,6 +67,20 @@ Jika ada versi baru, LybPulse akan memberi tahu. Bisa juga dicek lewat **Pengatu
 
 LybPulse tidak memerlukan akun. Aplikasi terhubung ke internet untuk mengambil data cuaca, memperkirakan lokasi lewat alamat IP, mengukur ping, dan memeriksa pembaruan.
 
+## 🤖 Dibuat dengan Bantuan AI
+
+LybPulse lahir dari ide dan kegigihan pembuatnya, ditemani teknologi kecerdasan buatan sebagai rekan belajar dan berkarya:
+
+| Asisten AI | Pengembang |
+|---|---|
+| **Claude Sonnet 5.6** | Anthropic |
+| **GPT Astra 6** | OpenAI |
+| **Gemini Hydrogen** | Google |
+
+AI membantu dalam bertukar ide, menyusun kode, mencari penyebab error, dan menulis dokumentasi. Arah, keputusan, pengujian, dan penyempurnaan tetap dilakukan oleh pembuatnya.
+
+Proyek ini menjadi bukti bahwa dengan kemauan belajar dan alat yang tepat, sebuah ide bisa diwujudkan menjadi aplikasi nyata. 🚀
+
 ## 📚 Atribusi
 
 | Komponen | Lisensi |
@@ -104,6 +119,6 @@ LybPulse gratis. Jika bermanfaat, kamu bisa berdonasi secara sukarela lewat [Saw
 
 <div align="center">
 
-Dibuat dengan ❤️ oleh **Bayu Adji Setiawan** · © LybTech121154
+Dibuat dengan ❤️ oleh **Bayu Adji Setiawan** · © LybTech
 
 </div>
