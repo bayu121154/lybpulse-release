@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="lyb.png" alt="Logo LYB" width="140">
+<img src="LYB.png" alt="Logo LYB" width="140">
 
 # LybPulse
 
