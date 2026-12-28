@@ -69,7 +69,7 @@ LybPulse tidak memerlukan akun. Aplikasi terhubung ke internet untuk mengambil d
 
 ## 🤖 Dibuat dengan Bantuan AI
 
-LybPulse lahir dari ide dan kegigihan pembuatnya, ditemani teknologi kecerdasan buatan sebagai rekan belajar dan berkarya:
+LybPulse lahir dari keisengan dan kegabutan, ditemani teknologi kecerdasan buatan sebagai rekan belajar dan berkarya:
 
 | Asisten AI | Pengembang |
 |---|---|
@@ -77,7 +77,7 @@ LybPulse lahir dari ide dan kegigihan pembuatnya, ditemani teknologi kecerdasan 
 | **GPT Astra 6** | OpenAI |
 | **Gemini Hydrogen** | Google |
 
-AI membantu dalam bertukar ide, menyusun kode, mencari penyebab error, dan menulis dokumentasi. Arah, keputusan, pengujian, dan penyempurnaan tetap dilakukan oleh pembuatnya.
+AI membantu dalam bertukar ide, menyusun kode, mencari penyebab error, dan menulis dokumentasi. Arah, keputusan, pengujian, dan penyempurnaan tetap dilakukan oleh saya.
 
 Proyek ini menjadi bukti bahwa dengan kemauan belajar dan alat yang tepat, sebuah ide bisa diwujudkan menjadi aplikasi nyata. 🚀
 
