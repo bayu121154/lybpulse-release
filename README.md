@@ -94,7 +94,7 @@ Proyek ini menjadi bukti bahwa dengan kemauan belajar dan alat yang tepat, sebua
 
 ## 🤲 Terima Kasih
 
-**Alhamdulillah**, segala puji bagi **Allah SWT**. Atas izin-Nya, LybPulse bisa terwujud.
+**Alhamdulillah**, segala puji bagi **Allah SWT**. Atas izin-Nya, LybPulse bisa terwujud. 
 
 Teristimewa untuk keluarga tercinta, sumber doa dan semangat:
 
