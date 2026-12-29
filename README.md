@@ -116,6 +116,12 @@ Terima kasih juga untuk teman-teman **pengikut di Threads** dan **anggota Telegr
 LybPulse gratis. Jika bermanfaat, kamu bisa berdonasi secara sukarela lewat [Saweria](https://saweria.co/LybTech121154).
 
 ---
+## Source Code and Policies
+
+- [Source code](https://github.com/bayu121154/lybpulse)
+- [MIT License](https://github.com/bayu121154/lybpulse/blob/main/LICENSE)
+- [Privacy Policy](https://github.com/bayu121154/lybpulse/blob/main/PRIVACY.md)
+- [Code Signing Policy](https://github.com/bayu121154/lybpulse/blob/main/CODE_SIGNING.md)
 
 <div align="center">
 
